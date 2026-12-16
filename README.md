@@ -72,13 +72,10 @@ The project follows these steps:
 The project processed approximately 1.57 million valid web server log records.
 
 ### Data Processing Summary
-
-| Metric           | Value     |
-
-| Original Records | 1,569,898 |
-| Cleaned Records  | 1,567,133 |
-| Removed Records  | 2,765     |
-| Unique Hosts     | 74,959    |
+  Original Records : 1,569,898 
+  Cleaned Records  : 1,567,133 
+  Removed Records  : 2,765     
+  Unique Hosts     : 74,959    
 
 ### HTTP Status Code Analysis
 
