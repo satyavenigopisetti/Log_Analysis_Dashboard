@@ -1,0 +1,16 @@
+
+# Dataset and generated files
+data/
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
