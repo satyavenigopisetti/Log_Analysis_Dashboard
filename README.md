@@ -84,11 +84,16 @@ The project processed approximately 1.57 million valid web server log records.
 
  200     --->          Successful             :   1,396,457 
  
- 302     --->          Redirection            :   26,422    
+ 302     --->          Redirection            :   26,422  
+ 
  304     --->          Not Modified           :   134,138   
+ 
  403     --->          Forbidden              :   171       
+ 
  404     --->          Not Found              :   9,915     
+ 
  500     --->          Internal Server Error  :   3         
+ 
  501     --->          Not Implemented        :   27        
 
 ### Important Findings
