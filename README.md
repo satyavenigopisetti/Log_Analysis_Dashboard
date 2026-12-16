@@ -21,13 +21,18 @@ The project demonstrates an end-to-end data analytics workflow, starting from ra
 
 ## Technologies Used
 
-Technology                        Purpose                                  
+Technology                                   Purpose                                  
 
-Python        ------>      Data processing and scripting            
+Python        ------>      Data processing and scripting    
+
 PySpark       ------>      Large-scale data processing and analysis 
-Spark SQL     ------>      Analytical queries                       
+
+Spark SQL     ------>      Analytical queries           
+
 Power BI      ------>      Interactive dashboard and visualization  
-Parquet       ------>      Processed data storage                   
+
+Parquet       ------>      Processed data storage       
+
 Git & GitHub  ------>      Version control and project hosting      
 
 ## Dataset
